@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "Infosys Ltd", "location": "Bangalore", "industry": "Software" },
+  { "id": 2, "name": "Tata Consultancy Services", "location": "Mumbai", "industry": "Software" },
+  { "id": 3, "name": "Reliance Industries", "location": "Mumbai", "industry": "Energy" },
+  { "id": 4, "name": "Wipro Ltd", "location": "Bangalore", "industry": "Software" },
+  { "id": 5, "name": "Hindustan Unilever", "location": "Mumbai", "industry": "Consumer Goods" },
+  { "id": 6, "name": "Mahindra & Mahindra", "location": "Mumbai", "industry": "Automobile" },
+  { "id": 7, "name": "ICICI Bank", "location": "Mumbai", "industry": "Finance" },
+  { "id": 8, "name": "HCL Technologies", "location": "Noida", "industry": "Software" },
+  { "id": 9, "name": "Bajaj Auto", "location": "Pune", "industry": "Automobile" },
+  { "id": 10, "name": "Godrej Consumer Products", "location": "Mumbai", "industry": "Consumer Goods" },
+  { "id": 11, "name": "Larsen & Toubro", "location": "Mumbai", "industry": "Engineering" },
+  { "id": 12, "name": "Adani Group", "location": "Ahmedabad", "industry": "Energy" },
+  { "id": 13, "name": "Maruti Suzuki", "location": "Gurgaon", "industry": "Automobile" },
+  { "id": 14, "name": "Axis Bank", "location": "Mumbai", "industry": "Finance" },
+  { "id": 15, "name": "Asian Paints", "location": "Mumbai", "industry": "Manufacturing" },
+  { "id": 16, "name": "Vedanta Resources", "location": "Mumbai", "industry": "Mining" },
+  { "id": 17, "name": "Tech Mahindra", "location": "Pune", "industry": "Software" },
+  { "id": 18, "name": "Nestlé India", "location": "Gurgaon", "industry": "Food & Beverage" },
+  { "id": 19, "name": "Tata Motors", "location": "Pune", "industry": "Automobile" },
+  { "id": 20, "name": "Bharti Airtel", "location": "New Delhi", "industry": "Telecommunications" }
+]
